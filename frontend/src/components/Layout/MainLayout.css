@@ -1,0 +1,52 @@
+.layout-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--color-bg-muted);
+}
+
+.main-content {
+    flex: 1;
+    margin-left: 260px;
+    /* Same as Sidebar width */
+    display: flex;
+    flex-direction: column;
+}
+
+.top-header {
+    height: 64px;
+    background-color: white;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.badge-pm {
+    background-color: rgba(0, 51, 98, 0.1);
+    color: var(--color-primary);
+    padding: 0.25rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.user-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-neutral);
+}
+
+.content-wrapper {
+    padding: 2rem;
+    flex: 1;
+}
